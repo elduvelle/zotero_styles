@@ -9,7 +9,7 @@ a few styles for zotero that are not in the official list:
 ## How to add a style to Zotero from the file?
 1. Save the Zotero 'style' file somewhere on your computer.
 2. In the document that you want to apply the style to: Zotero tab> Document Preferences>Manage Styles...
-3. > Add from file > select the new style file > Open
+3. Add from file > select the new style file > Open
 4. Close the Zotero Settings (X at top right)
 5. Reopen Zotero Settings Zotero> Document Preferences
 6. Scroll the style list to find the new style, click on it > OK
