@@ -13,3 +13,15 @@ a few styles for zotero that are not in the official list:
 4. Close the Zotero Settings (X at top right)
 5. Reopen Zotero Settings Zotero> Document Preferences
 6. Scroll the style list to find the new style, click on it > OK
+
+
+
+## Relevant links:
+- How to edit styles: https://www.zotero.org/support/dev/citation_styles/style_editing_step-by-step
+
+- How to contribute a style to Zotero: https://github.com/citation-style-language/styles/blob/master/CONTRIBUTING.md
+- specific to DOI:
+	- https://forums.zotero.org/discussion/81350/adding-doi-in-reference-list
+	- https://forums.zotero.org/discussion/101716/edit-style-to-include-doi
+	- https://forums.zotero.org/discussion/49477/doi-hyperlinking-in-word/
+
